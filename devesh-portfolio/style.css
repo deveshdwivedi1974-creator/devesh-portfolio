@@ -409,7 +409,9 @@
      overflow: hidden;
      border-block: 1px solid var(--line);
      background: #0d1018
+     
  }
+
 
  .ticker-track {
      display: flex;
@@ -418,7 +420,7 @@
      gap: 40px;
      min-width: max-content;
      padding: 19px 0;
-     animation: marquee 8s linear infinite;
+     animation: marquee 5s linear infinite;
      font: 10px var(--mono);
      letter-spacing: .13em;
      color: #b5bac8
